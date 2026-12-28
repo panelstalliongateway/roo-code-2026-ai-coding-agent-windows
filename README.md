@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Roo Code 2026 logo" width="96"></p>
 <h1 align="center">Roo Code 2026</h1>
 <p align="center">Open-source AI coding agent for VS Code that works as a team of specialized modes: Code, Architect, Ask, Debug and Orchestrator</p>
+<p align="center"><b>Roo Code 2026 3.54.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -117,6 +118,14 @@ The core idea is specialized modes. Instead of a single assistant, you get Code,
 The extension itself works with local models only. Point it at Ollama or LM Studio and both the chat and the tool loop stay on the machine. Codebase indexing and MCP servers also run locally, though some MCP servers call external services unless you choose offline ones.
 
 </details>
+
+<details>
+<summary>Where can I download Roo Code 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Roo Code 2026 3.54.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: roo code 2026 free download, roo code 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 

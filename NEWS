@@ -1,5 +1,5 @@
-Changes in this build
+== 3.54.0 (2026-12-26) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- updated translations
+- fixed crash on window resize
+- reduced startup time
