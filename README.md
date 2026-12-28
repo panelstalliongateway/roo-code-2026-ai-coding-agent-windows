@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Roo Code 2026 logo" width="96"></p>
 <h1 align="center">Roo Code 2026</h1>
 <p align="center">Open-source AI coding agent for VS Code that works as a team of specialized modes: Code, Architect, Ask, Debug and Orchestrator</p>
-<p align="center"><b>Roo Code 2026 3.54.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Roo Code 2026 3.54.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-3.54.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -22,33 +24,34 @@ Version 3.54.0 is the current stable build, published from tag v3.54.0 with the 
 
 ## Screenshots
 
-![Roo Code chat panel inside VS Code showing a finished task, the API request cost and a mode switch prompt](screenshots/roo_code_chat_interface.jpg)
+![Roo Code chat panel inside VS Code showing a finished task, the API request cost and a mode switch prompt](screenshots/roo-code-2026-1.jpg)
 
-![Roo Code codebase indexing settings panel with status Indexed and file watcher started](screenshots/roo_code_codebase_indexing.jpg)
+![Roo Code codebase indexing settings panel with status Indexed and file watcher started](screenshots/roo-code-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Modes with their own models:** Code, Architect, Ask, Debug and Orchestrator cover planning, implementation, questions and troubleshooting. Each mode remembers the last model it used and Roo switches automatically. Slash commands /code, /architect, /ask, /debug and /orchestrator jump between them, and Ctrl+period cycles.
-
 - **Custom modes and mode marketplace:** Define your own modes in the UI or as YAML with a slug, role definition, tool permissions and file restrictions, then scope them globally or to one project. The Roo Code Marketplace adds ready-made modes for React, testing, documentation and similar tasks in one click.
-
 - **Checkpoints on a shadow repository:** Automatic checkpoints snapshot the workspace before file changes into a separate Git repository, so you can compare states or restore files after a bad task. No GitHub account and no changes to your own commit history; the init timeout is adjustable from 10 to 60 seconds.
-
 - **Approve or reject every action:** File writes appear as diffs with green and red lines, commands show the exact string before running, and each step waits for approval. Auto-approve can be toggled per action type, the All and None chips flip whole groups at once, and the state is switchable with Ctrl+Alt+A or the roo-cline.toggleAutoApprove command.
-
 - **MCP servers and tools:** Connect Model Context Protocol servers over STDIO for local tools or Streamable HTTP and SSE for remote ones. Servers add tools and resources such as databases, APIs and browser control, with per-tool approval settings and a curated list of tested servers.
-
 - **Codebase indexing:** Semantic search over the whole project through the Indexing panel, backed by Qdrant and a file watcher that reports Indexed status. The settings screen exposes setup, advanced configuration, clear index data and save controls.
-
 - **Cloud and local providers:** Works with OpenRouter, Anthropic, Google Gemini, OpenAI-compatible endpoints, xAI, Mistral, Requesty, Vercel AI Gateway and many more, plus local models through Ollama and LM Studio and VS Code's own language model API.
-
 - **Subtasks and long sessions:** Orchestrator mode hands work to subtasks that run as separate tasks, and context condensing summarizes old conversation history so long sessions keep working. Slash commands, context mentions with @ and checkpoint recovery cover the rest of the workflow.
 
-## How it works
+## What's new in 3.54.0
+
+- **Modes with their own models**
+- **Custom modes and mode marketplace**
+- **Checkpoints on a shadow repository**
+- **Approve or reject every action**
+
+## How to install
 
 1. Open VS Code, press Ctrl+Shift+X, search for Roo Code, pick the entry by RooVeterinaryInc and click Install. Without Marketplace access, install the same build from Open VSX, or download roo-cline-3.54.0.vsix from GitHub Releases and choose Install from VSIX in the Extensions menu.
 2. Click the Roo Code icon in the Activity Bar, choose a provider on the welcome screen and paste the API key. OpenRouter is the recommended start; for offline work point Base URL at a local Ollama or LM Studio server instead.
@@ -134,6 +137,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: roo code 2026 · roo code 2026 free download · roo code 2026 full version · roo code 2026 offline installer · roo code 2026 windows 11 · roo code 2026 windows 10 · roo code 2026 setup · roo code 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
