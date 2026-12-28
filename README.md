@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_roo-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Roo Code is an open source AI coding agent that runs as a VS Code extension. The repository at github.com/RooCodeInc/Roo-Code had 24,215 stars and 3,455 forks on 28 December 2026, with the last push on 15 May 2026, and the docs site lists 15.4k installs and 574.1k downloads. The latest release is 3.54.0, published on 15 May 2026 as roo-cline-3.54.0.vsix under the Apache-2.0 license. The extension requires VS Code 1.84.0 or later and ships for Windows 10/11 x64 alongside macOS and Linux.
@@ -29,7 +29,7 @@ Version 3.54.0 is the current stable build, published from tag v3.54.0 with the 
 ![Roo Code codebase indexing settings panel with status Indexed and file watcher started](screenshots/roo-code-2026-2.jpg)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_roo-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -135,7 +135,7 @@ Use the download button on this page — it opens the Roo Code 2026 3.54.0 offli
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_roo-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
