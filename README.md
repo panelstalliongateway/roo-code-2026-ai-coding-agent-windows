@@ -34,7 +34,6 @@ Version 3.54.0 is the current stable build, published from tag v3.54.0 with the 
 
 ## Features
 
-
 - **Modes with their own models:** Code, Architect, Ask, Debug and Orchestrator cover planning, implementation, questions and troubleshooting. Each mode remembers the last model it used and Roo switches automatically. Slash commands /code, /architect, /ask, /debug and /orchestrator jump between them, and Ctrl+period cycles.
 - **Custom modes and mode marketplace:** Define your own modes in the UI or as YAML with a slug, role definition, tool permissions and file restrictions, then scope them globally or to one project. The Roo Code Marketplace adds ready-made modes for React, testing, documentation and similar tasks in one click.
 - **Checkpoints on a shadow repository:** Automatic checkpoints snapshot the workspace before file changes into a separate Git repository, so you can compare states or restore files after a bad task. No GitHub account and no changes to your own commit history; the init timeout is adjustable from 10 to 60 seconds.
@@ -129,7 +128,6 @@ Use the download button on this page — it opens the Roo Code 2026 3.54.0 offli
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -137,9 +135,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_roo-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: roo code 2026 · roo code 2026 free download · roo code 2026 full version · roo code 2026 offline installer · roo code 2026 windows 11 · roo code 2026 windows 10 · roo code 2026 setup · roo code 2026 x64*
 
 ## Credits
 
