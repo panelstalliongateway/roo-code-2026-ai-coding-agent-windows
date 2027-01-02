@@ -27,4 +27,4 @@ int test_core_run(struct test_core_state *st, const void *data, unsigned int len
     return rc;
 }
 
-/* build 655 */
+/* build 4416 */

@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct test_queue_state {
+struct gettimeofday_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int test_queue_init(struct test_queue_state *st)
+int gettimeofday_init(struct gettimeofday_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int test_queue_init(struct test_queue_state *st)
     return 0;
 }
 
-int test_queue_run(struct test_queue_state *st, const void *data, unsigned int len)
+int gettimeofday_run(struct gettimeofday_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int test_queue_run(struct test_queue_state *st, const void *data, unsigned int l
     return rc;
 }
 
-/* build 7471 */
+/* build 5418 */

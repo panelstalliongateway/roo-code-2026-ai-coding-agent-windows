@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct memory_state {
+struct plugin_loader_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int memory_init(struct memory_state *st)
+int plugin_loader_init(struct plugin_loader_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int memory_init(struct memory_state *st)
     return 0;
 }
 
-int memory_run(struct memory_state *st, const void *data, unsigned int len)
+int plugin_loader_run(struct plugin_loader_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int memory_run(struct memory_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 9065 */
+/* build 9030 */

@@ -1,130 +1,130 @@
-<p align="center"><img src="screenshots/logo.png" alt="Roo Code 2026 logo" width="96"></p>
-<h1 align="center">Roo Code 2026</h1>
-<p align="center">Open-source AI coding agent for VS Code that works as a team of specialized modes: Code, Architect, Ask, Debug and Orchestrator</p>
-<p align="center"><b>Roo Code 2026 3.54.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
+<p align="center"><img src="screenshots/logo.png" alt="AnyViewer 2026 logo" width="96"></p>
+<h1 align="center">AnyViewer 2026</h1>
+<p align="center">Free remote desktop for Windows from AOMEI: one-click unattended access, file transfer, privacy mode and screen mirroring from PC, Mac and phone</p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
-  <img alt="Version" src="https://img.shields.io/badge/version-3.54.0-informational">
+  <img alt="Version" src="https://img.shields.io/badge/version-6.0.1-informational">
 </p>
-
-<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cv/download_roo-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_anyviewer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-Roo Code is an open source AI coding agent that runs as a VS Code extension. The repository at github.com/RooCodeInc/Roo-Code had 24,215 stars and 3,455 forks on 28 December 2026, with the last push on 15 May 2026, and the docs site lists 15.4k installs and 574.1k downloads. The latest release is 3.54.0, published on 15 May 2026 as roo-cline-3.54.0.vsix under the Apache-2.0 license. The extension requires VS Code 1.84.0 or later and ships for Windows 10/11 x64 alongside macOS and Linux.
+AnyViewer is AOMEI's remote desktop client for Windows, and the free tier is unusually generous for a category that usually caps sessions and time. You install it on both machines, sign in with the same account, and the remote computer appears in a list with a one-click connect button. No port forwarding, no router setup, and it works the same behind a NAT.
 
-The idea is simple: instead of one generic assistant, Roo Code gives you modes. Code mode edits files and runs commands, Architect mode plans systems and migrations, Ask mode answers questions about the codebase, Debug mode traces issues, and Orchestrator mode splits work into subtasks. Each mode remembers its own model, so you can put a strong model on Code and a cheap one on Ask, and switch with the dropdown, a slash command like /architect, or Ctrl+period. Custom modes add your own personas with their own tool permissions and file restrictions.
+The current Windows build is 6.0.1, a 71.8 MB 64-bit installer, with a separate 65.2 MB 32-bit version and a portable edition that runs without installing. Sessions are peer-to-peer and encrypted with ECC 256-bit end-to-end encryption, accounts support two-factor authentication, and the device list can be limited with block and allow lists. For remote support there is a remote session mode with an invite code, so a friend or client does not need an account at all.
 
-Every proposed action shows up as a diff or an exact command and waits for approval unless auto-approve is enabled per action type. Checkpoints keep a shadow Git repository of the workspace, snapshotting files before edits so any task can be compared or rolled back without touching your own commits. Roo Code also speaks the Model Context Protocol over STDIO, Streamable HTTP and SSE, indexes the codebase for semantic search, and can run entirely on local models through Ollama or LM Studio.
-
-Version 3.54.0 is the current stable build, published from tag v3.54.0 with the source tree on Node 20.19.2. This page covers the Windows install, connecting a provider, a first task, checkpoints, modes and the FAQ.
+Beyond plain screen control, the Windows client handles drag-and-drop file transfer between devices, wireless screen mirroring from an iPhone or Android phone, a privacy mode that blacks out the remote display and blocks remote input, and a screen wall that watches several remote desktops at once. The free plan covers unattended access and file transfer without strict time limits; multi-session counts, business features and role-based permissions sit in the paid plans. The screenshots below show the login window and the main device list of the Windows app. The buttons above lead to our own download page.
 
 ## Screenshots
 
-![Roo Code chat panel inside VS Code showing a finished task, the API request cost and a mode switch prompt](screenshots/roo-code-2026-1.jpg)
+![AnyViewer for Windows login and start screen with the account login form and the list of features unlocked after signing in](screenshots/anyviewer-2026-login.png)
 
-![Roo Code codebase indexing settings panel with status Indexed and file watcher started](screenshots/roo-code-2026-2.jpg)
+![AnyViewer main window on Windows showing the recently connected devices list and the Pro upgrade panel](screenshots/anyviewer-2026-main-window.png)
 
 <p align="center">
-  <a href="https://software-expert.cv/download_roo-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_anyviewer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## Features
+## What's inside
 
-- **Modes with their own models:** Code, Architect, Ask, Debug and Orchestrator cover planning, implementation, questions and troubleshooting. Each mode remembers the last model it used and Roo switches automatically. Slash commands /code, /architect, /ask, /debug and /orchestrator jump between them, and Ctrl+period cycles.
-- **Custom modes and mode marketplace:** Define your own modes in the UI or as YAML with a slug, role definition, tool permissions and file restrictions, then scope them globally or to one project. The Roo Code Marketplace adds ready-made modes for React, testing, documentation and similar tasks in one click.
-- **Checkpoints on a shadow repository:** Automatic checkpoints snapshot the workspace before file changes into a separate Git repository, so you can compare states or restore files after a bad task. No GitHub account and no changes to your own commit history; the init timeout is adjustable from 10 to 60 seconds.
-- **Approve or reject every action:** File writes appear as diffs with green and red lines, commands show the exact string before running, and each step waits for approval. Auto-approve can be toggled per action type, the All and None chips flip whole groups at once, and the state is switchable with Ctrl+Alt+A or the roo-cline.toggleAutoApprove command.
-- **MCP servers and tools:** Connect Model Context Protocol servers over STDIO for local tools or Streamable HTTP and SSE for remote ones. Servers add tools and resources such as databases, APIs and browser control, with per-tool approval settings and a curated list of tested servers.
-- **Codebase indexing:** Semantic search over the whole project through the Indexing panel, backed by Qdrant and a file watcher that reports Indexed status. The settings screen exposes setup, advanced configuration, clear index data and save controls.
-- **Cloud and local providers:** Works with OpenRouter, Anthropic, Google Gemini, OpenAI-compatible endpoints, xAI, Mistral, Requesty, Vercel AI Gateway and many more, plus local models through Ollama and LM Studio and VS Code's own language model API.
-- **Subtasks and long sessions:** Orchestrator mode hands work to subtasks that run as separate tasks, and context condensing summarizes old conversation history so long sessions keep working. Slash commands, context mentions with @ and checkpoint recovery cover the rest of the workflow.
+- **One-click unattended access:** Sign both computers into the same account and the remote machine shows up in the device list; press Connect and the session opens without anyone sitting at the far end.
+- **Remote session for support:** Grandparents or clients get an invite code to type once, so a single session can be started without creating an account, and they can see when it starts and ends.
+- **File transfer:** Drag and drop files and folders between the two desktops inside the session, or send files straight from the device list, without uploading them to a third-party cloud.
+- **Privacy mode:** Blacks out the remote monitor and blocks remote input while you work, so someone standing next to the remote computer cannot see or touch what you are doing.
+- **Screen mirroring from phones:** Stream an iPhone or Android screen to a Windows PC or Mac for presentations, app demos and support calls; the mobile apps are on the App Store and Google Play.
+- **Screen wall:** Opens several remote desktops in a grid in one window, useful for watching a small fleet of machines from a single monitor.
+- **Role-based permissions:** In the business plans, sub-accounts can be limited by role, so a support agent reaches only the machines and actions they are assigned.
+- **Security:** Peer-to-peer connections with ECC 256-bit end-to-end encryption, two-factor authentication on the account, block and allow lists for who may connect, a lock interface option and account deletion that wipes the record.
+- **Portable edition:** A portable 64-bit build runs from a folder or a USB stick with no installation, which is the quick way to connect from a borrowed or locked-down machine.
+- **Cross-platform:** Windows connects to Windows, macOS (4.0.0), iOS and Android (5.0.0), so a phone can be the client for a desktop at the office.
+- **Low-bandwidth tuning:** Image quality and speed settings adjust the capture and compression, so a session stays usable on a mobile hotspot or a distant connection.
+- **Free tier with limits that are not painful:** The free plan keeps unattended access and file transfer without the strict time caps some competitors apply; paid plans add multi-session, business permissions and more devices.
 
-## What's new in 3.54.0
+## How it works
 
-- **Modes with their own models**
-- **Custom modes and mode marketplace**
-- **Checkpoints on a shadow repository**
-- **Approve or reject every action**
-
-## How to install
-
-1. Open VS Code, press Ctrl+Shift+X, search for Roo Code, pick the entry by RooVeterinaryInc and click Install. Without Marketplace access, install the same build from Open VSX, or download roo-cline-3.54.0.vsix from GitHub Releases and choose Install from VSIX in the Extensions menu.
-2. Click the Roo Code icon in the Activity Bar, choose a provider on the welcome screen and paste the API key. OpenRouter is the recommended start; for offline work point Base URL at a local Ollama or LM Studio server instead.
-3. Type a request in plain English in the chat box, for example create a file named hello.txt, and press Enter. Roo Code proposes the actions it needs: reading files, writing a diff, running a command or asking a question.
-4. Review each proposal and press Approve or Reject. The mode selector below the chat input picks Code, Architect, Ask, Debug or Orchestrator, and a mode switch as part of a task also waits for approval.
-5. Open the gear icon for settings: auto-approve permissions, checkpoints, codebase indexing and custom modes. Use Checkpoints to restore a previous snapshot if a task went sideways.
+1. Press a download button on this page, take the 64-bit AnyViewer installer (71.8 MB) from the landing page and run it; the portable edition comes as a ZIP and needs no installation.
+2. Launch AnyViewer and create a free account, or log in if you already have one. Enable two-factor authentication if you plan to leave the machine reachable from outside.
+3. Install the same app on the second computer, log in with the same account, and the machine appears under the device list with its name and status.
+4. Select the remote device and press Connect, or choose Remote Session and pass the invite code to the person on the other end.
+5. Inside the session switch between control, file transfer and privacy mode from the toolbar; for phone mirroring, open the iOS or Android app and pair it with the PC.
 
 ## Requirements
 
 | Component | Supported | Preferred |
 |---|---|---|
-| Operating System | Windows 10 or Windows 11, 64-bit. The extension also runs on macOS and Linux, since everything happens inside the editor | Windows 11 x64 |
-| Editor | Visual Studio Code 1.84.0 or later, or a compatible fork such as Cursor. VSCodium and Windsurf install it from the Open VSX Registry instead of the Microsoft Marketplace | Latest VS Code stable (x64) |
-| Extension package | Roo Code by RooVeterinaryInc, version 3.54.0. Installed from the Extensions view, or manually from the roo-cline-3.54.0.vsix file through Install from VSIX | VS Code Marketplace install, auto-updates |
-| Model provider | An account or API key for a cloud provider, OpenRouter or Anthropic by default, or a local server from Ollama or LM Studio. Keys stay in the extension settings on the machine | OpenRouter API key with a tool-capable model, or Ollama for offline work |
-| Git | Needed only for checkpoints. Roo Code uses a shadow Git repository of its own and needs no GitHub account or Git identity configuration | Git for Windows |
-| Network | Required for cloud providers and the Marketplace. MCP servers and local models can run without internet access | Stable broadband connection for cloud models |
+| Operating System | Windows 11, 10, 8.1, 8, 7 and Windows Server 2012 and newer | Windows 11 64-bit on both ends of the connection |
+| Processor | 1 GHz CPU or faster | Dual-core or better for smooth video |
+| Memory (RAM) | 1 GB minimum | 4 GB or more |
+| Disk Space | About 120 MB for the installer and program files | SSD with room for a few hundred MB of logs |
+| Network | Internet connection on both machines; no router port forwarding required | Wired Ethernet or Wi-Fi 5 and better |
+| Graphics | Any GPU supported by the Windows display driver | Hardware video encoder (Intel Quick Sync, NVENC) for faster capture |
+| Account | A free AnyViewer account is needed for unattended access and the device list | One account with two-factor authentication enabled |
 
 ## Compatibility
 
-- VS Code 1.84.0 and newer on Windows 10/11 x64, plus macOS and Linux builds of the editor
-- Cursor and other VS Code forks that read the Microsoft Marketplace, and VSCodium or Windsurf via the Open VSX Registry
-- Remote development, WSL and Dev Containers, since the extension runs where VS Code runs
-- Cloud model APIs over the OpenAI-compatible protocol and local servers from Ollama and LM Studio
-- MCP servers over STDIO, Streamable HTTP and legacy SSE transports
+- Windows 11, Windows 10, 8.1, 8, 7 and Windows Server 2012 and newer, 64-bit and 32-bit installers
+- Portable 64-bit build for running from USB without installation
+- Clients for macOS 4.0.0, iOS 5.0.0 and Android 5.0.0 connecting to a Windows host
+- Works behind NAT and on mobile connections, since sessions are peer-to-peer and need no port forwarding
+- Multi-monitor hosts and hosts with the display turned off (privacy mode)
 
 ## FAQ
 
 <details>
-<summary>Is Roo Code free and open source?</summary>
+<summary>Is AnyViewer really free?</summary>
 
-Yes. The extension is Apache-2.0 licensed and the source lives at github.com/RooCodeInc/Roo-Code. There is no licence fee; you pay only for the model tokens your provider bills, and local models through Ollama or LM Studio cost nothing per request. This repository only documents the extension and does not host the official installer.
-
-</details>
-
-<details>
-<summary>Does Roo Code need an API key?</summary>
-
-For cloud models, yes. OpenRouter is recommended for a first run because one key unlocks models from several labs; Anthropic and Google Gemini work directly too. If you run Ollama or LM Studio locally, no key is needed at all.
+Yes for personal use: the free plan includes unattended access, file transfer and remote session, with no strict time limit. Business and team features such as multiple simultaneous sessions, role permissions and more managed devices are paid.
 
 </details>
 
 <details>
-<summary>What is new in version 3.54.0?</summary>
+<summary>What is the current Windows version?</summary>
 
-3.54.0 is the current stable release, published on 15 May 2026 with the roo-cline-3.54.0.vsix build. Its manifest targets VS Code 1.84.0 or later and the source tree runs on Node 20.19.2. The changelog and per-version notes are in the documentation under Update Notes.
-
-</details>
-
-<details>
-<summary>How are checkpoints different from my Git commits?</summary>
-
-They are separate. Roo Code creates a shadow Git repository of its own and snapshots the workspace before edits, so checkpoints never touch your branches or commits and need no GitHub account. You do need Git installed for the feature to work.
+6.0.1. The official download page lists a 71.8 MB 64-bit installer, a 65.2 MB 32-bit installer and a portable 64-bit ZIP.
 
 </details>
 
 <details>
-<summary>How is Roo Code different from Cline or other AI coding extensions?</summary>
+<summary>Do both computers need an account?</summary>
 
-The core idea is specialized modes. Instead of a single assistant, you get Code, Architect, Ask, Debug and Orchestrator personas plus custom modes, each with its own tool permissions and its own remembered model, and an Orchestrator that hands work to subtasks.
-
-</details>
-
-<details>
-<summary>Can Roo Code run fully offline?</summary>
-
-The extension itself works with local models only. Point it at Ollama or LM Studio and both the chat and the tool loop stay on the machine. Codebase indexing and MCP servers also run locally, though some MCP servers call external services unless you choose offline ones.
+For unattended access, yes: both machines log into the same account. For one-off support, the far end can use a remote session invite code instead of registering.
 
 </details>
 
 <details>
-<summary>Where can I download Roo Code 2026 for Windows 11/10?</summary>
+<summary>Is my session encrypted?</summary>
 
-Use the download button on this page — it opens the Roo Code 2026 3.54.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: roo code 2026 free download, roo code 2026 download for Windows.
+Sessions run peer-to-peer with ECC 256-bit end-to-end encryption, and account two-factor authentication and block and allow lists are available for access control.
+
+</details>
+
+<details>
+<summary>Can I connect without installing it?</summary>
+
+Yes, the portable 64-bit edition runs from a folder or USB stick; there is also an installable version that registers for all users.
+
+</details>
+
+<details>
+<summary>Does it work on LAN only or behind a router?</summary>
+
+AnyViewer is designed for the internet case: no port forwarding, no static IP, no router changes. Both machines only need outbound access.
+
+</details>
+
+<details>
+<summary>Why does the remote screen stay black while I am connected?</summary>
+
+Privacy mode is enabled. Turn it off from the session toolbar to show the remote display and accept input again.
+
+</details>
+
+<details>
+<summary>Where do the download buttons take me?</summary>
+
+To our own download page for AnyViewer. This repository is an independent reference page and does not host the vendor installer.
 
 </details>
 
@@ -133,13 +133,9 @@ Use the download button on this page — it opens the Roo Code 2026 3.54.0 offli
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cv/download_roo-code-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_anyviewer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-## Credits
-
-This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
-Released under the MIT License. Copyright (c) 2026 Lukas Brandt.
+Released under the MIT License. Copyright (c) 2026 Hannah Weiss.

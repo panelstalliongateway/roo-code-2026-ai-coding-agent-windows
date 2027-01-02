@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct contrib_main_state {
+struct options_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int contrib_main_init(struct contrib_main_state *st)
+int options_init(struct options_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int contrib_main_init(struct contrib_main_state *st)
     return 0;
 }
 
-int contrib_main_run(struct contrib_main_state *st, const void *data, unsigned int len)
+int options_run(struct options_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int contrib_main_run(struct contrib_main_state *st, const void *data, unsigned i
     return rc;
 }
 
-/* build 6858 */
+/* build 6228 */

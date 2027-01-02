@@ -1,5 +1,5 @@
-#ifndef PL_SDK_H
-#define PL_SDK_H
+#ifndef PL_THREADS_H
+#define PL_THREADS_H
 
 #include <stdint.h>
 #include <stddef.h>

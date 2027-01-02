@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct realpath_state {
+struct events_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int realpath_init(struct realpath_state *st)
+int events_init(struct events_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int realpath_init(struct realpath_state *st)
     return 0;
 }
 
-int realpath_run(struct realpath_state *st, const void *data, unsigned int len)
+int events_run(struct events_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int realpath_run(struct realpath_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 1764 */
+/* build 5594 */
